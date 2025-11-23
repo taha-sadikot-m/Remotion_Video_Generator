@@ -1,0 +1,30 @@
+{
+  "name": "procedural-data-viz",
+  "version": "1.0.0",
+  "description": "Procedural Data Visualization Reel with Remotion",
+  "scripts": {
+    "start": "remotion preview src/index.ts",
+    "build": "remotion render src/index.ts ProceduralViz out/video.mp4",
+    "upgrade": "remotion upgrade",
+    "test": "eslint src --ext ts,tsx,js,jsx"
+  },
+  "dependencies": {
+    "remotion": "4.0.215",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "d3-scale": "^4.0.2",
+    "d3-shape": "^3.2.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "@types/d3-scale": "^4.0.8",
+    "@types/d3-shape": "^3.1.6",
+    "@remotion/cli": "4.0.215",
+    "@remotion/eslint-config": "4.0.215",
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0",
+    "typescript": "^5.0.0"
+  }
+}
